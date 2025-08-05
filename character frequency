@@ -1,0 +1,12 @@
+def get_char_frequency(line):
+    line=line.lower()
+    unique_char_set=set(line)
+    unique_char_set.discard(" ")
+    unique_char_list=sorted(unique_char_set)
+    for item in unique_char_list:
+        frequency=line.count(item)
+        result="{char} : {count}"
+        print(result.format(char=item,count=frequency))
+    
+line=input()
+get_char_frequency(line)
